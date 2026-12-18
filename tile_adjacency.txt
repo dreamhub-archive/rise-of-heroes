@@ -1,0 +1,239 @@
+TILE ADJACENCY, LEARNED
+=======================
+
+152 distinct (sheet, a, dir, b) keys.
+Per-sheet pairs are same-sheet only; the cross-sheet links
+below them are the separate graph. Every adjacency is counted twice,
+once from each end, so freq[A][E][B] == freq[B][W][A].
+A direction's percentages are of THAT direction's total.
+
+
+=== CROSS-SHEET LINKS ===
+37 tiles over all sheets, 76 pairs in sheet-blind space.
+30 mutual relations survive both gates, 24 of them cross a .dmi boundary.
+Used ONLY to fill the middle of a frame set; see the (adopted: ...) lines per sheet below.
+
+
+--- sheet 1: dirt.dmi --- 12 observations, 11 pairs
+    ids: 1="2"  6="7"  7="8"  
+
+  tile 1    "2"   4 obs   self 0.0%
+      N        1 :  7=1(100%)
+      NW       1 :  7=1(100%)
+
+  tile 6    "7"   2 obs   self 0.0%
+
+  tile 7    "8"   6 obs   self 33.3%
+      E        1 :  7=1(100%)
+      SE       1 :  1=1(100%)
+      S        1 :  1=1(100%)
+      W        1 :  7=1(100%)
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 1    2                N=7(n=1, accepts 1)  NW=7(n=1, accepts 1)
+      tile 6    7              
+      tile 7    8                SE=1(n=1, accepts 1)  S=1(n=1, accepts 1)
+
+    layout from the walk
+
+    sheet layout  1 x 2, 2 of 3 tiles placed
+      8              
+      2              
+      unplaced: tile 6
+    2 placed of 3, 0 conflicts   (partial)
+
+    1 set after cutting where the art does not meet:  1x2/2 tiles
+
+    wang ids  (TL TR BL BR, 1 = terrain)  from the grid, the art set aside   [art: frame 32x32, 0 cols, 0 of 13 frames read, 3 placed by the walk]
+      tile 1     1 0 0 0   0x0100000000000000
+      tile 7     0 0 1 0   0x0000010000000000
+
+
+--- sheet 4: wall.dmi --- 3 observations, 3 pairs
+    ids: 20="snowmtn2"  52="entrance2"  53="entrance5"  
+
+  tile 20   "snowmtn2"   1 obs   self 0.0%
+
+  tile 52   "entrance2"   1 obs   self 0.0%
+
+  tile 53   "entrance5"   1 obs   self 0.0%
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 20   snowmtn2       
+      tile 52   entrance2      
+      tile 53   entrance5      
+
+
+--- sheet 5: cities.dmi --- 4 observations, 4 pairs
+    ids: 0="1"  1="2"  2="3"  3="4"  
+
+  tile 0    "1"   1 obs   self 0.0%
+
+  tile 1    "2"   1 obs   self 0.0%
+
+  tile 2    "3"   1 obs   self 0.0%
+
+  tile 3    "4"   1 obs   self 0.0%
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 0    1              
+      tile 1    2              
+      tile 2    3              
+      tile 3    4              
+
+
+--- sheet 7: building.dmi --- 29 observations, 9 pairs
+    ids: 54="stairs54"  55="stairs56"  56="stairs65"  57="stairs45"  71="tower1"  72="tower4"  
+
+  tile 54   "stairs54"   6 obs   self 0.0%
+
+  tile 55   "stairs56"   6 obs   self 0.0%
+
+  tile 56   "stairs65"   6 obs   self 0.0%
+
+  tile 57   "stairs45"   6 obs   self 0.0%
+
+  tile 71   "tower1"   3 obs   self 0.0%
+      N        1 :  72=1(100%)
+
+  tile 72   "tower4"   2 obs   self 0.0%
+      S        1 :  71=1(100%)
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 54   stairs54       
+      tile 55   stairs56       
+      tile 56   stairs65       
+      tile 57   stairs45       
+      tile 71   tower1           N=72(n=1, accepts 1)
+      tile 72   tower4           S=71(n=1, accepts 1)
+
+    layout from the walk
+
+    sheet layout  1 x 2, 2 of 6 tiles placed
+      tower4         
+      tower1         
+      unplaced: tile 54
+      unplaced: tile 55
+      unplaced: tile 56
+      unplaced: tile 57
+    2 placed of 6, 0 conflicts   (partial)
+
+    1 set after cutting where the art does not meet:  1x2/2 tiles
+
+    wang ids  (TL TR BL BR, 1 = terrain)  from the grid, the art set aside   [art: frame 32x32, 0 cols, 0 of 73 frames read, 6 placed by the walk]
+      tile 71    1 0 0 0   0x0100000000000000
+      tile 72    0 0 1 0   0x0000010000000000
+
+
+--- sheet 11: cave.dmi --- 27 observations, 8 pairs
+    ids: 0="1"  1="2"  2="3"  3="4"  4="5"  5="6"  
+
+  tile 0    "1"   15 obs   self 0.0%
+
+  tile 1    "2"   2 obs   self 0.0%
+
+  tile 2    "3"   4 obs   self 0.0%
+
+  tile 3    "4"   1 obs   self 0.0%
+
+  tile 4    "5"   3 obs   self 0.0%
+
+  tile 5    "6"   2 obs   self 0.0%
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 0    1              
+      tile 1    2              
+      tile 2    3              
+      tile 3    4              
+      tile 4    5              
+      tile 5    6              
+
+
+--- sheet 12: floors.dmi --- 43 observations, 17 pairs
+    ids: 0="1"  4="stone4"  5="stone5"  13="redfloor"  14="greenfloor"  15="bluefloor"  16="blackfloor"  22="carpet1"  23="carpet2"  26="carpet5"  32="stair5"  
+
+  tile 0    "1"   15 obs   self 0.0%
+
+  tile 4    "stone4"   1 obs   self 0.0%
+
+  tile 5    "stone5"   2 obs   self 0.0%
+
+  tile 13   "redfloor"   5 obs   self 0.0%
+
+  tile 14   "greenfloor"   5 obs   self 0.0%
+
+  tile 15   "bluefloor"   2 obs   self 0.0%
+
+  tile 16   "blackfloor"   9 obs   self 0.0%
+
+  tile 22   "carpet1"   1 obs   self 0.0%
+
+  tile 23   "carpet2"   1 obs   self 0.0%
+
+  tile 26   "carpet5"   1 obs   self 0.0%
+
+  tile 32   "stair5"   1 obs   self 0.0%
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 0    1              
+      tile 4    stone4         
+      tile 5    stone5         
+      tile 13   redfloor       
+      tile 14   greenfloor     
+      tile 15   bluefloor      
+      tile 16   blackfloor     
+      tile 22   carpet1        
+      tile 23   carpet2        
+      tile 26   carpet5        
+      tile 32   stair5         
+
+
+--- sheet 14: snow.dmi --- 2296 observations, 14 pairs
+    ids: 4="snow5"  17="ice5"  
+
+  tile 4    "snow5"   2292 obs   self 99.3%
+      N      297 :  4=295(99%)  17=2(1%)
+      NE     265 :  4=265(100%)
+      E      310 :  4=310(100%)
+      SE     268 :  4=268(100%)
+      S      295 :  4=295(100%)
+      SW     265 :  4=265(100%)
+      W      310 :  4=310(100%)
+      NW     268 :  4=268(100%)
+
+  tile 17   "ice5"   4 obs   self 0.0%
+      S        2 :  4=2(100%)
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 4    snow5            N=17(n=2, accepts 1)
+      tile 17   ice5             S=4(n=2, accepts 1)
+
+    layout from the walk
+
+    sheet layout  1 x 2, 2 of 2 tiles placed
+      ice5           
+      snow5          
+    2 placed of 2, 0 conflicts
+
+    1 set after cutting where the art does not meet:  1x2/2 tiles
+
+    wang ids  (TL TR BL BR, 1 = terrain)  from the grid, the art set aside   [art: frame 32x32, 0 cols, 0 of 58 frames read, 2 placed by the walk]
+      tile 4     1 0 0 0   0x0100000000000000
+      tile 17    0 0 1 0   0x0000010000000000
+
+
+--- sheet 15: lightgrass.dmi --- 4112 observations, 10 pairs
+    ids: 0=""  
+
+  tile 0    ""   4112 obs   self 100.0%
+      N      534 :  0=534(100%)
+      NE     483 :  0=483(100%)
+      E      555 :  0=555(100%)
+      SE     483 :  0=483(100%)
+      S      534 :  0=534(100%)
+      SW     483 :  0=483(100%)
+      W      555 :  0=555(100%)
+      NW     483 :  0=483(100%)
+
+    neighbours (mutual: both tiles name each other)   0 one-sided claims dropped
+      tile 0                   
